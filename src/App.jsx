@@ -1,9 +1,7 @@
 import "./App.css";
 
+import BusinessCard from "./components/BusinessCard/BusinessCard";
+
 export default function App() {
-  return (
-    <div>
-      <h1>Digital Business Card</h1>
-    </div>
-  );
+  return <BusinessCard />;
 }
