@@ -1,0 +1,8 @@
+.business-card {
+  width: 1850px;
+  height: 980px;
+
+  display: flex;
+  flex-direction: column;
+  background: lightblue;
+}

@@ -1,9 +1,15 @@
-import AboutCard from "./AboutCard/AboutCard";
-import SkillsCard from "./SkillsCard/SkillsCard";
-import LearningCard from "./LearningCard/LearningCard";
-import ProjectsCard from "./ProjectsCard/ProjectsCard";
-import ContactBanner from "./ContactBanner/ContactBanner";
+import "./MainContent.css";
+
+import TopRow from "./TopRow/TopRow";
+import BottomRow from "./BottomRow/BottomRow";
+import CTASection from "./CTASection/CTASection";
 
 export default function MainContent() {
-  return;
+  return (
+    <div className="main-content">
+      <TopRow />
+      <BottomRow />
+      <CTASection />
+    </div>
+  );
 }
