@@ -1,0 +1,6 @@
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+  height: 648px;
+  /* border: 1px solid black; */
+}
