@@ -1,6 +1,26 @@
 .sidebar-hero {
   display: flex;
+  position: relative;
   flex-direction: column;
+  justify-content: end;
+  align-items: center;
+
   height: 332px;
-  /* border: 1px solid black; */
+
+  background: #0a2764;
+}
+.hero-background {
+  position: absolute;
+}
+
+.profile-image-placeholder {
+  position: absolute;
+
+  width: 260px;
+  height: 260px;
+
+  background: #d9d9d9;
+
+  border: 8px solid #fbfdfe;
+  border-radius: 50%;
 }

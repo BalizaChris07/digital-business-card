@@ -1,0 +1,9 @@
+.projects-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 660px;
+  height: 406px;
+
+  background: rgb(95, 7, 7);
+}

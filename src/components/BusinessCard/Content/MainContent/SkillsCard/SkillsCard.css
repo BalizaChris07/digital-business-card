@@ -1,0 +1,9 @@
+.skills-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 660px;
+  height: 260px;
+
+  background: rgb(114, 21, 143);
+}

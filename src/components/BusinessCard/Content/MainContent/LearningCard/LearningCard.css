@@ -1,0 +1,9 @@
+.learning-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 544px;
+  height: 337px;
+
+  background: rgb(81, 255, 0);
+}

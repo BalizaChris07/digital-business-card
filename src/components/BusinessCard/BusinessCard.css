@@ -1,7 +1,9 @@
 .business-card {
+  display: flex;
+  flex-direction: column;
+
   width: 1850px;
   height: 980px;
 
-  display: flex;
-  flex-direction: column;
+  font-family: Poppins;
 }

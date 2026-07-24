@@ -1,0 +1,41 @@
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  /* gap: 8px; */
+}
+
+.name {
+  margin-bottom: 7px;
+
+  color: #0b0e1d;
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.role {
+  margin-bottom: 15px;
+
+  color: #1b46ae;
+
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.sub-title {
+  margin-bottom: 12px;
+
+  color: #64748b;
+
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.divider {
+  width: 64px;
+  height: 4px;
+
+  background: #1b46ae;
+  border-radius: 333px;
+}

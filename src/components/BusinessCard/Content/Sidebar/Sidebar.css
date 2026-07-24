@@ -1,6 +1,8 @@
 .sidebar {
-  width: 550px;
   display: flex;
   flex-direction: column;
-  background: lightgreen;
+
+  width: 550px;
+
+  background: #f5f6fd;
 }

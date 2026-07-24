@@ -1,7 +1,29 @@
 .main-content {
   display: flex;
-  flex: 1;
+  flex-direction: column;
+
   width: 1300px;
-  height: 100%;
-  background: rgb(66, 201, 235);
+  height: 980px;
+
+  padding: 32px;
+  gap: 32px;
+
+  background: #fefefe;
+}
+
+.columns {
+  display: flex;
+  gap: 32px;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
 }

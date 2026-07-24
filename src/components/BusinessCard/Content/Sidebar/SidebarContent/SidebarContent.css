@@ -1,6 +1,9 @@
 .sidebar-content {
   display: flex;
   flex-direction: column;
+
   height: 648px;
-  /* border: 1px solid black; */
+
+  padding: 8px 32px 72px;
+  gap: 28px;
 }

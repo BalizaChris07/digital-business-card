@@ -1,0 +1,9 @@
+.about-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 544px;
+  height: 329px;
+
+  background: gold;
+}
