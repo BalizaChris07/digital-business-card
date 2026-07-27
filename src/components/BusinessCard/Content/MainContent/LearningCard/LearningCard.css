@@ -2,8 +2,83 @@
   display: flex;
   flex-direction: column;
 
-  width: 544px;
-  height: 337px;
+  width: 100%;
+  height: 100%;
 
-  background: rgb(81, 255, 0);
+  border-radius: var(--radius-card);
+
+  background: #fefefe;
+  box-shadow: var(--shadow-card);
+}
+
+.learning-header-holder {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 84px;
+
+  gap: 20px;
+
+  padding: 0 20px;
+
+  .h2 {
+    font-size: 28px;
+    font-weight: 500;
+  }
+}
+
+.learning-divider {
+  width: 100%;
+  height: 2px;
+
+  background: #e5e7eb;
+}
+
+.learning-card-holder {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  height: 251px;
+
+  padding: 21px 28px 27px;
+  gap: 13px;
+
+  .learning-text-holder {
+    padding: 0 20px;
+
+    text-align: start;
+
+    color: #29333a;
+
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 150%;
+  }
+}
+
+.learning-text-bottom {
+  display: flex;
+  align-items: center;
+
+  height: 70px;
+  width: 100%;
+
+  padding: 15px 23px;
+  gap: 10px;
+
+  background: #1b46ae;
+  border-radius: 12px;
+
+  font-size: 14px;
+  line-height: 140%;
+  font-weight: 400;
+  color: #fefefe;
+}
+
+.learning-text-bottom img {
+  width: 38px;
+  height: 38px;
+  padding-bottom: 3px;
 }

@@ -1,4 +1,13 @@
 .footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   height: 65px;
-  background: lightcoral;
+  background: #06132b;
+
+  p {
+    color: #fefefe;
+    font-size: 20px;
+    font-weight: 600;
+  }
 }

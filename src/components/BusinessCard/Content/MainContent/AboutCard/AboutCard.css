@@ -2,8 +2,59 @@
   display: flex;
   flex-direction: column;
 
-  width: 544px;
-  height: 329px;
+  width: 100%;
+  height: 100%;
 
-  background: gold;
+  border-radius: var(--radius-card);
+
+  background: #fefefe;
+  box-shadow: var(--shadow-card);
+}
+
+.about-header-holder {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 84px;
+
+  padding: 0 20px;
+
+  .h2 {
+    font-size: 28px;
+    font-weight: 500;
+  }
+}
+.about-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 20px;
+}
+
+.about-divider {
+  width: 100%;
+  height: 2px;
+
+  background: #e5e7eb;
+}
+
+.about-text-holder {
+  display: flex;
+
+  width: 100%;
+  height: 243px;
+
+  padding: 21px 45px 30px;
+
+  .about-text {
+    text-align: start;
+
+    color: #29333a;
+
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 160%;
+  }
 }

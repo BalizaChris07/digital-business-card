@@ -1,8 +1,11 @@
 .sidebar {
   display: flex;
   flex-direction: column;
+  position: relative;
 
   width: 550px;
 
   background: #f5f6fd;
+
+  box-shadow: 4px 0 16px rgb(10 38 99 / 8%);
 }

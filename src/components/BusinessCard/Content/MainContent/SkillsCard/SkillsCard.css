@@ -2,8 +2,87 @@
   display: flex;
   flex-direction: column;
 
-  width: 660px;
-  height: 260px;
+  width: 100%;
+  height: 100%;
 
-  background: rgb(114, 21, 143);
+  border-radius: var(--radius-card);
+
+  background: #fefefe;
+
+  box-shadow: var(--shadow-card);
+
+  text-align: center;
+}
+
+.skills-header-holder {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 84px;
+
+  padding: 0 20px;
+
+  .h2 {
+    font-size: 28px;
+    font-weight: 500;
+  }
+}
+
+.skills-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 20px;
+}
+
+.skills-divider {
+  width: 100%;
+  height: 2px;
+
+  background: #e5e7eb;
+}
+
+.skills-card-holder {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  height: 174px;
+
+  padding: 24px 52px 24px 53px;
+}
+
+.skills-holder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  height: 100%;
+
+  gap: 56px;
+  padding: 8px 33.5px 0 33.5px;
+}
+
+.skill-holder {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100px;
+  height: 100px;
+
+  gap: 12px;
+
+  p {
+    color: #29333a;
+
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 170%;
+  }
 }
